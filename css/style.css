@@ -564,3 +564,87 @@ nav ul li a:hover {
     }
 
 }
+
+/* Customer Management */
+
+.customer-table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.customer-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+.customer-table th {
+    background: #f4f6fa;
+    padding: 16px;
+    text-align: left;
+    color: #263247;
+    font-size: 14px;
+}
+
+.customer-table td {
+    padding: 16px;
+    border-bottom: 1px solid #edf0f5;
+    font-size: 14px;
+}
+
+.customer-table tr:hover {
+    background: #f9fafc;
+}
+
+
+/* Customer Action Buttons */
+
+.edit-btn {
+    background: #e6efff;
+    color: #3977d5;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.customer-delete-btn {
+    background: #ffe5e5;
+    color: #df5555;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* Textarea */
+
+.modal textarea {
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    resize: vertical;
+    min-height: 80px;
+    font-family: inherit;
+}
+
+
+/* Customer Responsive */
+
+@media (max-width: 700px) {
+
+    .customer-table-container {
+        overflow-x: auto;
+    }
+
+    .customer-table {
+        min-width: 750px;
+    }
+
+}
