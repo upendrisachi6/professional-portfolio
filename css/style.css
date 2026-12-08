@@ -648,3 +648,170 @@ nav ul li a:hover {
     }
 
 }
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+/* Images */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Tablet Devices */
+
+@media screen and (max-width: 992px) {
+
+    header {
+        padding: 20px 5%;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    .home {
+        padding: 50px 5%;
+    }
+
+    .home-content h1 {
+        font-size: 45px;
+    }
+
+    .about,
+    .education,
+    .skills,
+    .projects,
+    .experience,
+    .cv,
+    .contact {
+        padding: 60px 5%;
+    }
+
+    .projects-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .experience-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Mobile Devices */
+
+@media screen and (max-width: 768px) {
+
+    /* Navigation */
+
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    /* Home */
+
+    .home {
+        min-height: auto;
+        padding: 70px 5%;
+    }
+
+    .home-content h1 {
+        font-size: 36px;
+    }
+
+    .home-content h2 {
+        font-size: 20px;
+    }
+
+    .home-content p {
+        font-size: 15px;
+    }
+
+    /* Section Headings */
+
+    .about-content h2,
+    .education-content h2,
+    .skills-content h2,
+    .projects-content h2,
+    .experience-content h2,
+    .cv-content h2,
+    .contact-content h2 {
+        font-size: 30px;
+    }
+
+    /* Grid Layouts */
+
+    .about-details,
+    .skills-container,
+    .projects-container,
+    .experience-container,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    /* Cards */
+
+    .about-box,
+    .education-box,
+    .skills-box,
+    .project-card,
+    .experience-card,
+    .contact-box {
+        padding: 20px;
+    }
+
+    /* Buttons */
+
+    .btn {
+        padding: 10px 18px;
+        font-size: 14px;
+    }
+
+}
+
+/* Small Mobile Devices */
+
+@media screen and (max-width: 480px) {
+
+    .home-content h1 {
+        font-size: 30px;
+    }
+
+    .home-content h2 {
+        font-size: 18px;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav ul li a {
+        font-size: 12px;
+    }
+
+    .projects,
+    .skills,
+    .experience,
+    .contact {
+        padding: 45px 5%;
+    }
+
+}
