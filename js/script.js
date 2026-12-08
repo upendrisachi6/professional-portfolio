@@ -805,3 +805,96 @@ displayRooms();
 // DISPLAY CUSTOMER DATA
 
 displayCustomers();
+
+// Mobile Navigation Menu
+
+const menuToggle = document.getElementById("menu-toggle");
+const navMenu = document.getElementById("nav-menu");
+
+menuToggle.addEventListener("click", function () {
+
+    navMenu.classList.toggle("active");
+
+    const isExpanded = navMenu.classList.contains("active");
+
+    menuToggle.setAttribute("aria-expanded", isExpanded);
+
+    menuToggle.textContent = isExpanded ? "✕" : "☰";
+
+});
+
+
+// Close Menu After Clicking a Link
+
+const navLinks = document.querySelectorAll("#nav-menu a");
+
+navLinks.forEach(function (link) {
+
+    link.addEventListener("click", function () {
+
+        navMenu.classList.remove("active");
+
+        menuToggle.textContent = "☰";
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+    });
+
+});
+
+
+// Smooth Scrolling
+
+document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+
+    link.addEventListener("click", function (event) {
+
+        const target = document.querySelector(this.getAttribute("href"));
+
+        if (target) {
+
+            event.preventDefault();
+
+            target.scrollIntoView({
+                behavior: "smooth"
+            });
+
+        }
+
+    });
+
+});
+
+
+// Back To Top Button
+
+const backToTop = document.getElementById("back-to-top");
+
+window.addEventListener("scroll", function () {
+
+    if (window.scrollY > 300) {
+
+        backToTop.classList.add("show");
+
+    } else {
+
+        backToTop.classList.remove("show");
+
+    }
+
+});
+
+backToTop.addEventListener("click", function () {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+});
+
+
+// Dynamic Current Year
+
+document.getElementById("current-year").textContent =
+    new Date().getFullYear();
