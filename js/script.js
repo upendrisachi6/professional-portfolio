@@ -899,30 +899,31 @@ backToTop.addEventListener("click", function () {
 document.getElementById("current-year").textContent =
     new Date().getFullYear();
 
-    // Education Section Animation
+    // Education Section Scroll Animation
+
 document.addEventListener("DOMContentLoaded", function () {
 
     const educationCard = document.querySelector(".education-card");
 
-    if (educationCard) {
-        educationCard.style.opacity = "0";
-        educationCard.style.transform = "translateY(30px)";
+    if (!educationCard) return;
 
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    educationCard.style.transition = "all 0.8s ease";
-                    educationCard.style.opacity = "1";
-                    educationCard.style.transform = "translateY(0)";
+    educationCard.classList.add("education-hidden");
 
-                    observer.unobserve(educationCard);
-                }
-            });
-        }, {
-            threshold: 0.2
+    const educationObserver = new IntersectionObserver((entries) => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+                entry.target.classList.add("education-show");
+                educationObserver.unobserve(entry.target);
+            }
+
         });
 
-        observer.observe(educationCard);
-    }
+    }, {
+        threshold: 0.2
+    });
+
+    educationObserver.observe(educationCard);
 
 });
