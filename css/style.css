@@ -859,59 +859,7 @@ html {
     color: #ffffff;
 }
 
-/* Contact Form */
 
-.input-group {
-    margin-bottom: 20px;
-}
-
-.input-group input,
-.input-group textarea {
-    width: 100%;
-    padding: 15px;
-    background: #0b1220;
-    border: 1px solid #334155;
-    border-radius: 8px;
-    color: #ffffff;
-    font-size: 15px;
-    outline: none;
-    font-family: inherit;
-}
-
-.input-group input:focus,
-.input-group textarea:focus {
-    border-color: #38bdf8;
-    box-shadow: 0 0 8px rgba(56, 189, 248, 0.2);
-}
-
-.input-group input::placeholder,
-.input-group textarea::placeholder {
-    color: #94a3b8;
-}
-
-.input-group textarea {
-    resize: vertical;
-}
-
-/* Send Button */
-
-.contact-btn {
-    width: 100%;
-    padding: 15px;
-    background: #38bdf8;
-    color: #0b1220;
-    border: none;
-    border-radius: 8px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.contact-btn:hover {
-    background: #0ea5e9;
-    transform: translateY(-3px);
-}
 
 /* Responsive Design */
 
