@@ -927,3 +927,43 @@ document.addEventListener("DOMContentLoaded", function () {
     educationObserver.observe(educationCard);
 
 });
+
+// Contact Form Functionality
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const contactForm = document.getElementById("contactForm");
+
+    if (contactForm) {
+
+        contactForm.addEventListener("submit", function (e) {
+
+            e.preventDefault();
+
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+            const subject = document.getElementById("subject").value;
+            const message = document.getElementById("message").value;
+
+            const recipient = "your-email@gmail.com";
+
+            const mailSubject = encodeURIComponent(subject);
+
+            const mailBody = encodeURIComponent(
+                "Name: " + name +
+                "\nEmail: " + email +
+                "\n\nMessage:\n" + message
+            );
+
+            const mailtoLink =
+                "mailto:" + recipient +
+                "?subject=" + mailSubject +
+                "&body=" + mailBody;
+
+            window.location.href = mailtoLink;
+
+        });
+
+    }
+
+});
