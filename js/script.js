@@ -967,3 +967,24 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 });
+
+// CV Section Functionality
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const viewCV = document.querySelector(".view-btn");
+    const downloadCV = document.querySelector(".download-btn");
+
+    if (viewCV) {
+        viewCV.addEventListener("click", function () {
+            console.log("CV View Button Clicked");
+        });
+    }
+
+    if (downloadCV) {
+        downloadCV.addEventListener("click", function () {
+            console.log("CV Download Button Clicked");
+        });
+    }
+
+});
