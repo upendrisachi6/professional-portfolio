@@ -1026,3 +1026,31 @@ html {
         box-sizing: border-box;
     }
 }
+
+.home {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.home-image img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #00abf0;
+    box-shadow: 0 0 20px rgba(0, 171, 240, 0.3);
+}
+
+@media (max-width: 768px) {
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .home-image img {
+        width: 220px;
+        height: 220px;
+    }
+}
